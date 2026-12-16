@@ -1,14 +1,14 @@
 # Submission: Deekshitha Aluka, AI-Native Full Stack Developer Assignment
 
 ## Links
-- **Live app:** `<PASTE VERCEL URL>`
-- **Walkthrough video:** see `VIDEO_URL.txt`
+- **Live app:** https://ajaia-docs-iota-one.vercel.app
+- **Walkthrough video:** https://www.loom.com/share/7f41d167b19a4061814d38878c930943
 - **Google Drive folder:** `<PASTE DRIVE LINK>`
 
 ## Test accounts (no password; pick on the sign-in screen)
 - `alice@ajaia.test`: owner
-- `bob@ajaia.test`: share with **Can edit**
-- `carol@ajaia.test`: share with **View only**
+- `bob@ajaia.test`: share with Can edit
+- `carol@ajaia.test`: share with View only
 
 ## What's included
 | Item | Location |

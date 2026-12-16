@@ -3,7 +3,7 @@
 ## Links
 - **Live app:** https://ajaia-docs-iota-one.vercel.app
 - **Walkthrough video:** https://www.loom.com/share/7f41d167b19a4061814d38878c930943
-- **Google Drive folder:** `<PASTE DRIVE LINK>`
+- **Google Drive folder:** https://drive.google.com/file/d/1k_6HQ50pK0drq1ILqtVJJssVboJSonaB/view?usp=sharing
 
 ## Test accounts (no password; pick on the sign-in screen)
 - `alice@ajaia.test`: owner
